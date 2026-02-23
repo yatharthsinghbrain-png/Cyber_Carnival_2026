@@ -243,13 +243,3 @@ pip install -r requirements.txt
 | Model predicting mostly benign | SMOTE is applied — retrain if issue persists |
 
 ---
-
-## ⚠️ Disclaimer
-
-This project is built for educational purposes as part of a hackathon. The test URLs used are fabricated patterns and should **not** be visited in a browser.
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
